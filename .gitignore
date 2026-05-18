@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+*.traj
+*.log
+
+# Keep generated README demonstration GIFs, but ignore larger local reruns.
+assets/animations/*_cpu_mode_*.gif
+assets/animations/*_gpu_mode_*.gif
+assets/animations/*_summary.json

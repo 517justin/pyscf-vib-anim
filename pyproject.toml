@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyscf-vib-anim"
+version = "0.1.0"
+description = "Generate molecule vibration animations with PySCF analytic Hessians and an ASE optimization workflow."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "DFT simulation examples"}
+]
+dependencies = [
+  "ase>=3.22",
+  "matplotlib>=3.7",
+  "numpy>=1.24",
+  "pillow>=9.5",
+  "pyscf>=2.5"
+]
+
+[project.optional-dependencies]
+gpu = ["gpu4pyscf"]
+dev = ["pytest"]
+
+[project.scripts]
+pyscf-vibrate = "pyscf_molecule_vibration.cli:main"
+pyscf-vibrate-benchmark = "pyscf_molecule_vibration.benchmark:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

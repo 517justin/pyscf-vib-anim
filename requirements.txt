@@ -1,0 +1,8 @@
+ase>=3.22
+matplotlib>=3.7
+numpy>=1.24
+pillow>=9.5
+pyscf>=2.5
+
+# Optional NVIDIA GPU acceleration:
+# gpu4pyscf

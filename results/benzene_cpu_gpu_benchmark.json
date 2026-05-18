@@ -1,0 +1,33 @@
+{
+  "molecule": "benzene",
+  "basis": "6-31g*",
+  "xc": "b3lyp",
+  "python": "3.13.12",
+  "platform": "Linux-6.17.0-23-generic-x86_64-with-glibc2.39",
+  "records": [
+    {
+      "backend": "cpu",
+      "status": "ok",
+      "optimization_seconds": 3.980001110903686e-07,
+      "hessian_seconds": 63.21402943699991,
+      "total_seconds": 63.21402983500002,
+      "frequencies_cm1": {
+        "6": 412.55206104481084,
+        "7": 412.93038709487615,
+        "8": 619.3686506230241
+      }
+    },
+    {
+      "backend": "gpu",
+      "status": "ok",
+      "optimization_seconds": 2.570000106061343e-07,
+      "hessian_seconds": 21.294244456999877,
+      "total_seconds": 21.294244713999888,
+      "frequencies_cm1": {
+        "6": 412.5550356122195,
+        "7": 412.92776156927306,
+        "8": 619.3720702172122
+      }
+    }
+  ]
+}

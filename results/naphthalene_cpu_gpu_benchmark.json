@@ -1,0 +1,33 @@
+{
+  "molecule": "naphthalene",
+  "basis": "6-31g*",
+  "xc": "b3lyp",
+  "python": "3.13.12",
+  "platform": "Linux-6.17.0-23-generic-x86_64-with-glibc2.39",
+  "records": [
+    {
+      "backend": "cpu",
+      "status": "ok",
+      "optimization_seconds": 2.5500003175693564e-07,
+      "hessian_seconds": 224.20745252400002,
+      "total_seconds": 224.20745277900005,
+      "frequencies_cm1": {
+        "6": 151.22117214383582,
+        "7": 199.1680070530494,
+        "8": 368.5147091185051
+      }
+    },
+    {
+      "backend": "gpu",
+      "status": "ok",
+      "optimization_seconds": 2.2299991542240605e-07,
+      "hessian_seconds": 55.368736147999925,
+      "total_seconds": 55.36873637099984,
+      "frequencies_cm1": {
+        "6": 151.22176787735015,
+        "7": 199.16730517432913,
+        "8": 368.5178401378068
+      }
+    }
+  ]
+}
